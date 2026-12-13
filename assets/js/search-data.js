@@ -34,17 +34,6 @@ ninja.data = [{
           window.location.href = "/blog/2024/photo-gallery/";
         
       },
-    },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
-      
-        title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
-        
-      },
     },{id: "post-a-post-with-tabs",
       
         title: "a post with tabs",
@@ -265,17 +254,6 @@ ninja.data = [{
           window.location.href = "/blog/2022/giscus-comments/";
         
       },
-    },{id: "post-displaying-external-posts-on-your-al-folio-blog",
-      
-        title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
-        
-      },
     },{id: "post-a-post-with-redirect",
       
         title: "a post with redirect",
@@ -437,6 +415,12 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-received-the-2026-openharmony-starlight-mentor-award-2026-开源鸿蒙星光导师奖励-sparkles-smile",
           title: 'Received the 2026 OpenHarmony Starlight Mentor Award (2026 开源鸿蒙星光导师奖励)! :sparkles: :smile:',
+          description: "",
+          section: "News",},{id: "news-two-papers-have-been-accepted-by-aaai-2027-swe-openharmony-benchmarking-ai-coding-agents-for-implementing-openharmony-apps-and-imu-influence-guided-retain-data-free-machine-unlearning-congratulations-to-zhihao-xindi-and-the-team-sparkles-smile",
+          title: 'Two papers have been accepted by AAAI 2027: “SWE-OpenHarmony: Benchmarking AI Coding Agents...',
+          description: "",
+          section: "News",},{id: "news-our-paper-towards-strengthening-program-analysis-for-openharmony-through-llm-guided-pointer-analysis-has-been-accepted-by-the-icse-2027-seip-track-congratulations-to-yizhuo-and-the-team-sparkles-smile",
+          title: 'Our paper “Towards Strengthening Program Analysis for OpenHarmony through LLM-Guided Pointer Analysis” has...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
